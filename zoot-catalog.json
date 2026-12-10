@@ -1,0 +1,20 @@
+
+{
+  "name": "ZOOT - Catálogo",
+  "packages": [
+    {
+      "titleId": "PPSA93339",
+      "title": "ZOOT",
+      "category": "game",
+      "version": "3.0.0",
+      "sizeBytes": 33870000000,
+      "description": "Jogo autoral ZOOT.",
+      "downloadLinks": [
+        {
+          "name": "VikingFile",
+          "url": "https://vik1ngf1le.online/f/uExLf1jcOU#ZOOT"
+        }
+      ]
+    }
+  ]
+}
