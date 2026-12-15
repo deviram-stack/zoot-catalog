@@ -1,4 +1,3 @@
-
 {
   "name": "ZOOT - Catálogo",
   "packages": [
@@ -13,6 +12,26 @@
         {
           "name": "VikingFile",
           "url": "https://vik1ngf1le.online/f/uExLf1jcOU#ZOOT"
+        }
+      ]
+    },
+    {
+      "title": "Pokkén Tournament DX",
+      "category": "game",
+      "version": "1.3.3",
+      "description": "Pokkén Tournament DX - Jogo Base (1.0.0), Update (1.3.3) e DLCs.",
+      "downloadLinks": [
+        {
+          "name": "Base Game (v1.0.0) - DataNodes",
+          "url": "https://datanodes.to/ca29wh7urufk/Pokken_Tournament_DX_(Base_Game).7z"
+        },
+        {
+          "name": "Update (v1.3.3) - DataNodes",
+          "url": "https://datanodes.to/3ck9zn09hjpn/Pokken_Tournament_DX_v1.3.3.7z"
+        },
+        {
+          "name": "DLCs - DataNodes",
+          "url": "https://datanodes.to/fugmt94jxlcy/Pokken_Tournament_DX_DLCs.rar"
         }
       ]
     }
