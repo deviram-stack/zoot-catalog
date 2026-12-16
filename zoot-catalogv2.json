@@ -56,6 +56,35 @@
           "url": "https://datanodes.to/fugmt94jxlcy/Pokken_Tournament_DX_DLCs.rar"
         }
       ]
+    },
+    {
+      "titleId": "PPSA99016",
+      "title": "Super Mario Odyssey - Base Game",
+      "category": "game",
+      "version": "1.0.0",
+      "sizeBytes": 5200000000,
+      "description": "Super Mario Odyssey - Jogo base v1.0.0.",
+      "downloadLinks": [
+        {
+          "name": "DataNodes",
+          "url": "https://datanodes.to/j9whrjt124np/Super_Mario_Odyssey_(Base_Game).7z"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA99016",
+      "title": "Super Mario Odyssey - Update",
+      "category": "update",
+      "version": "1.4.1",
+      "sizeBytes": 569500000,
+      "description": "Super Mario Odyssey - Atualização v1.4.1.",
+      "downloadLinks": [
+        {
+          "name": "DataNodes",
+          "url": "https://datanodes.to/r8fgt9ird3sb/Super_Mario_Odyssey_[0100000000010800][v262144].7z"
+        }
+      ]
     }
   ]
 }
+
