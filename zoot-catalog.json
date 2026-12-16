@@ -4,7 +4,7 @@
     {
       "titleId": "PPSA93339",
       "title": "ZOOT",
-      "category": "game"
+      "category": "game",
       "version": "3.0.0",
       "sizeBytes": 33870000000,
       "description": "Jogo autoral ZOOT.",
@@ -58,7 +58,7 @@
       ]
     },
     {
-      "titleId": "PPSA9908",
+      "titleId": "PPSA99017",
       "title": "Super Mario Odyssey - Base Game",
       "category": "game",
       "version": "1.0.0",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "titleId": "PPSA9908",
+      "titleId": "PPSA99017",
       "title": "Super Mario Odyssey - Update",
       "category": "update",
       "version": "1.4.1",
@@ -82,6 +82,48 @@
         {
           "name": "DataNodes",
           "url": "https://datanodes.to/r8fgt9ird3sb/Super_Mario_Odyssey_[0100000000010800][v262144].7z"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA9908",
+      "title": "Mario Kart 8 Deluxe - Base Game",
+      "category": "game",
+      "version": "1.0.0",
+      "sizeBytes": 6770000000,
+      "description": "Mario Kart 8 Deluxe - Jogo base.",
+      "downloadLinks": [
+        {
+          "name": "Share.zip",
+          "url": "https://share.zip/file/23bb958c-5caf-45e4-bfc5-59cb801479ce"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA9908",
+      "title": "Mario Kart 8 Deluxe - Update",
+      "category": "update",
+      "version": "1.0.0",
+      "sizeBytes": 4520000000,
+      "description": "Mario Kart 8 Deluxe - Atualização.",
+      "downloadLinks": [
+        {
+          "name": "Share.zip",
+          "url": "https://share.zip/file/c955583f-d8e6-4677-ac96-099fda1c5f3b"
+        }
+      ]
+    },
+    {
+      "titleId": "PPSA9908",
+      "title": "Mario Kart 8 Deluxe - DLCs",
+      "category": "dlc",
+      "version": "1.0.0",
+      "sizeBytes": 118000,
+      "description": "Mario Kart 8 Deluxe - Pacote de DLCs.",
+      "downloadLinks": [
+        {
+          "name": "Share.zip",
+          "url": "https://share.zip/file/a0cad217-3579-4c1c-8b32-08f1f07cdc81"
         }
       ]
     }
