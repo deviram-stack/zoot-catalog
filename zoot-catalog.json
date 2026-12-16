@@ -86,12 +86,12 @@
       ]
     },
     {
-      "titleId": "PPSA9908",
+      "titleId": "PPSA6792",
       "title": "Mario Kart 8 Deluxe - Base Game",
       "category": "game",
       "version": "1.0.0",
       "sizeBytes": 6770000000,
-      "description": "Mario Kart 8 Deluxe - Jogo base.",
+      "description": "Mario Kart 8 Deluxe - Jogo base v1.0.0.",
       "downloadLinks": [
         {
           "name": "Share.zip",
@@ -100,12 +100,12 @@
       ]
     },
     {
-      "titleId": "PPSA9908",
+      "titleId": "PPSA6792",
       "title": "Mario Kart 8 Deluxe - Update",
       "category": "update",
-      "version": "1.0.0",
+      "version": "4.0.1",
       "sizeBytes": 4520000000,
-      "description": "Mario Kart 8 Deluxe - Atualização.",
+      "description": "Mario Kart 8 Deluxe - Atualização v4.0.1.",
       "downloadLinks": [
         {
           "name": "Share.zip",
@@ -114,12 +114,12 @@
       ]
     },
     {
-      "titleId": "PPSA9908",
+      "titleId": "PPSA6792",
       "title": "Mario Kart 8 Deluxe - DLCs",
       "category": "dlc",
-      "version": "1.0.0",
+      "version": "4.0.1",
       "sizeBytes": 118000,
-      "description": "Mario Kart 8 Deluxe - Pacote de DLCs.",
+      "description": "Mario Kart 8 Deluxe - Pacote de DLCs v4.0.1.",
       "downloadLinks": [
         {
           "name": "Share.zip",
